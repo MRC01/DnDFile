@@ -11,9 +11,6 @@ import DnD.model.Pet;
  */
 public class PanelPetList extends PanelBase implements ActionListener, ListSelectionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	protected static final int	kHeight = 8;
 
 	protected static final Pet[] ourTemplateArray = new Pet[0];

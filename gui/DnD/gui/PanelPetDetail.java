@@ -10,9 +10,6 @@ import DnD.model.Pet;
  */
 public class PanelPetDetail extends PanelBase implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	protected static final Pet kEmptyPet = new Pet();
 
 	// GUI stuff

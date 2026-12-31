@@ -10,9 +10,6 @@ import DnD.model.Thief;
  */
 public class PanelClassThief extends PanelClassInfo implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	// Other stuff
 	FieldMap[]		itsFMSkills;
 	FieldMap		itsFMBStab;

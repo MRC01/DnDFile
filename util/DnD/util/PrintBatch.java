@@ -10,9 +10,6 @@ import java.util.*;
  */
 public class PrintBatch extends ArrayList<PrintLine>
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	Dimension	itsPageSiz;
 	int		itsXHalf;
 	/* final */ int	TOP_MARGIN = 20,

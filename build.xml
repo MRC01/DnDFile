@@ -3,6 +3,7 @@
 	<property name="bin.dir" value="bin"/>
 	<property name="cp" value="${bin.dir}"/>
 	<property name="junit" value="${env.JUNIT_HOME}"/>
+	<property name="lint" value="-Xlint:all,-serial,-rawtypes"/>
 	<target name="dirs">
 		<mkdir dir="${bin.dir}"/>
 		<copy todir="${bin.dir}">
@@ -14,25 +15,25 @@
 
 	<target name="util" depends="dirs">
 		<javac includeantruntime="false" classpath="${cp}" debug="on" srcdir="util" destdir="${bin.dir}">
-			<compilerarg value="-Xlint:all"/>
+			<compilerarg value="${lint}"/>
 		</javac>
 	</target>
 
 	<target name="model" depends="util">
 		<javac includeantruntime="false" classpath="${cp}" debug="on" srcdir="model" destdir="${bin.dir}">
-			<compilerarg value="-Xlint:all"/>
+			<compilerarg value="${lint}"/>
 		</javac>
 	</target>
 
 	<target name="gui" depends="model, util">
 		<javac includeantruntime="false" classpath="${cp}" debug="on" srcdir="gui" destdir="${bin.dir}">
-			<compilerarg value="-Xlint:all"/>
+			<compilerarg value="${lint}"/>
 		</javac>
 	</target>
 
 	<target name="main" depends="gui, util">
 		<javac includeantruntime="false" classpath="${cp}" debug="on" srcdir="main" destdir="${bin.dir}">
-			<compilerarg value="-Xlint:all"/>
+			<compilerarg value="${lint}"/>
 		</javac>
 	</target>
 
@@ -47,7 +48,7 @@
 
 	<target name="test">
 		<javac includeantruntime="false" classpath="${cp};${junit}/junit-4.8.2.jar" debug="on" srcdir="test" destdir="${bin.dir}">
-			<compilerarg value="-Xlint:all"/>
+			<compilerarg value="${lint}"/>
 		</javac>
 	</target>
 

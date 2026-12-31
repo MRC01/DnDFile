@@ -6,9 +6,6 @@ import java.util.*;
 // Represents a line of items to print - each is a PrintItem
 public class PrintLine extends LinkedList<PrintItem>
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	Dimension	itsComputedSize;
 
 	public PrintLine()

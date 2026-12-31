@@ -7,9 +7,6 @@ import javax.swing.*;
  */
 public class ListBox<T> extends JList<T>
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	protected static final int	kHeight = 4;
 
 	public ListBox()

@@ -12,9 +12,6 @@ import DnD.model.AbilScore;
  */
 public class PanelAbilScore extends PanelBase implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	// GUI stuff
 	JTextField[]	itsABVal, itsABAdj;
 	JButton		itsButABAdj;

@@ -13,9 +13,6 @@ import DnD.model.Race;
 // This is the GUI panel for basic info, part 2
 public class PanelBasicInfo2 extends PanelBase implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	// GUI stuff
 	JPanel			itsBGPanel;
 	ButtonGroup		itsBGType;

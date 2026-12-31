@@ -18,9 +18,6 @@ import DnD.util.*;
  */
 public class PanelEquipment extends PanelBase implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	static final int	kTreeHeight = 10;
 
 	// GUI stuff
@@ -291,9 +288,6 @@ public class PanelEquipment extends PanelBase implements ActionListener
 	// dialog box for adding & editing items
 	public class ItemDialog extends JDialog implements ActionListener
 	{
-		// This stops the Java compiler from complaining
-		private static final long serialVersionUID = 1;
-
 		JButton			itsButOK, itsButCancel;
 		JTextField		itsTFName, itsTFDesc;
 		JCheckBox		itsCBAdd, itsCBChild;
@@ -436,9 +430,6 @@ public class PanelEquipment extends PanelBase implements ActionListener
 	// This class controls drag & drop on the tree
 	class EquipTransferHandler extends TransferHandler
 	{
-		// This stops the Java compiler from complaining
-		private static final long serialVersionUID = 1;
-
 		DataFlavor	itsNodeFlavor;
 		DataFlavor[]	itsFlavors;
 		Item		itsRemParent, itsRemItem;

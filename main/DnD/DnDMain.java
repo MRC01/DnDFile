@@ -50,7 +50,7 @@ public class DnDMain
 		// Fire up the GUI
 		f = new JFrame("D&D Character Manager");
 		ourMainGui = MainGui.create(f);
-		f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+		f.setDefaultCloseOperation(JFrame.DO_NOTHING_ON_CLOSE);
 		f.addWindowListener(
 				new WindowAdapter()
 				{

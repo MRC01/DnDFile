@@ -15,9 +15,6 @@ import DnD.model.Wealth;
  */
 public class PanelWealth extends PanelBase implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	// GUI stuff
 	PanelWealthList		itsWealthList;
 	PanelWealthDetail	itsWealthDetail;

@@ -9,9 +9,6 @@ import java.lang.reflect.*;
  */
 public class ValueDialog<T> extends JDialog implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	JButton		itsButOK, itsButCancel;
 	JTextField	itsTF;
 	T			itsValue;

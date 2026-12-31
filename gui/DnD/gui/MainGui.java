@@ -12,9 +12,6 @@ import DnD.util.*;
 // It instantiates & arranges the other GUI panels.
 public class MainGui extends Container implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	static private final long serialVersionUID = 1;
-
 	static public final int	kFieldLen = 28;
 
 	protected static MainGui	ourSelf;
@@ -48,13 +45,13 @@ public class MainGui extends Container implements ActionListener
 
 	protected boolean charDirtyConfirm()
 	{
-		boolean	rc = true;
+		boolean	rc = false;
 		
 		if(itsChar != null)
 		{
 			if(itsChar.isDirty())
 			{
-				rc = yesNoBox("Warning: Unsaved Changes", "This character has unsaved changes that will be lost.\nContinue without saving?");
+				rc = yesNoBox("Warning: Unsaved Changes", "This character has unsaved changes that will be lost.\nAbort this operation?");
 			}
 		}
 		return rc;
@@ -155,13 +152,21 @@ public class MainGui extends Container implements ActionListener
 		}
 	}
 
-
 	public void shutdown()
 	{
+		boolean reallyExit = true;
 		if(charDirtySaveConfirm())
 		{
-			FileSave(itsCharStreamer == null);
+			if(!FileSave(itsCharStreamer == null))
+			{
+				// File didn't save - re-confirm exit
+				if(charDirtyConfirm())
+					reallyExit = false;
+			}
 		}
+		// This will force the entire application to exit
+		if(reallyExit)
+			itsFrame.dispose();
 	}
 
 	public void applyAll()
@@ -183,7 +188,7 @@ public class MainGui extends Container implements ActionListener
 		// menu/file/new
 		if(bc.equals(itsMFNew.getText()))
 		{
-			if(charDirtyConfirm())
+			if(!charDirtyConfirm())
 				newChar();
 		}
 		// menu/file/save
@@ -200,7 +205,7 @@ public class MainGui extends Container implements ActionListener
 		// menu/file/open
 		else if(bc.equals(itsMFOpen.getText()))
 		{
-			if(charDirtyConfirm())
+			if(!charDirtyConfirm())
 				FileOpen();
 		}
 		// menu/file/print
@@ -210,11 +215,7 @@ public class MainGui extends Container implements ActionListener
 		}
 		else if(bc.equals(itsMFExit.getText()))
 		{
-			if(charDirtyConfirm())
-			{
-				// This will force the entire application to exit
-				itsFrame.dispose();
-			}
+			shutdown();
 		}
 		// menu/edit/apply
 		else if(bc.equals(itsMEApply.getText()))
@@ -229,7 +230,7 @@ public class MainGui extends Container implements ActionListener
 		// menu/edit/generate
 		else if(bc.equals(itsMEGen.getText()))
 		{
-			if(charDirtyConfirm())
+			if(!charDirtyConfirm())
 				CharGenerate();
 		}
 		// menu/help/about
@@ -287,8 +288,10 @@ public class MainGui extends Container implements ActionListener
 		}
 	}
 
-	protected void FileSave(boolean newFile)
+	protected boolean FileSave(boolean newFile)
 	{
+		boolean	rc = false;
+
 		// Apply all changes
 		applyAll();
 		// Get a streamer for this char
@@ -304,6 +307,7 @@ public class MainGui extends Container implements ActionListener
 				 * This means the path & filename must exist.
 				 * Make this last-used path the default for future use.
 				 */
+				rc = true;
 				itsCharPath = itsCharStreamer.getPath();
 			}
 			catch(Exception e)
@@ -311,6 +315,7 @@ public class MainGui extends Container implements ActionListener
 				errBox("Character Save Failed", e);
 			}
 		}
+		return rc;
 	}
 
 	protected void FileOpen()

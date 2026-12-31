@@ -26,9 +26,6 @@ import DnD.model.ClassInfo;
 */
 public abstract class PanelClassInfo extends PanelBase implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	// optional classname delimiter to indicate custom spell type suffix
 	private static final String kSpellTypeSuffixDelim = "-";
 

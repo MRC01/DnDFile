@@ -9,9 +9,6 @@ import javax.swing.*;
  */
 public class PanelListBox<T> extends PanelBase implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	protected static final int	kHeight = 4;
 
 	// GUI stuff

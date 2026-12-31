@@ -10,11 +10,8 @@ import DnD.gui.MainGui.GuiCfg;
  */
 public abstract class PanelBase extends JPanel implements ActionListener
 {
-	// This stops the Java compiler from complaining about serialization ID
-	private static final long serialVersionUID = 1;
-
 	static final int	kModeAdd = 1,
-				kModeEdit = 2;
+						kModeEdit = 2;
 
 	JButton		itsButApply, itsButRevert;
 

@@ -16,9 +16,6 @@ import DnD.model.MagicUser;
  */
 public class PanelClassMUBase extends PanelClassInfo implements ActionListener, PanelWithSpellBook
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	// GUI stuff
 	PanelSpellList		itsSpellList;
 	PanelSpellDetail	itsSpellDetail;

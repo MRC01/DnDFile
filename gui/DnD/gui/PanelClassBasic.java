@@ -14,9 +14,6 @@ import DnD.model.*;
  */
 public class PanelClassBasic extends PanelBase implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	static final int	kFieldLen = 10;
 
 	// GUI stuff

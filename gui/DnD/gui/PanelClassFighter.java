@@ -15,9 +15,6 @@ import DnD.model.SpellBook;
  */
 public class PanelClassFighter extends PanelClassInfo implements ActionListener, PanelWithSpellBook
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-	
 	// Dummy spellbooks for non-Rangers
 	protected static SpellBook		ourEmptySpellBook = new SpellBook();
 	protected static List<String>	ourEmptySpellList = new ArrayList<String>();

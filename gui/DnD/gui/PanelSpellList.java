@@ -12,9 +12,6 @@ import DnD.model.SpellBook;
  */
 public class PanelSpellList extends PanelBase implements ActionListener, ListSelectionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	protected static final int	kHeight = 10;
 
 	protected static final SpellBook.Spell[] ourTemplateArray = new SpellBook.Spell[0];

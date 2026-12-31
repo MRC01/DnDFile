@@ -150,7 +150,7 @@ public class Thief extends ClassInfo
 			deleteAGClassAbils();
 			itsAbils.add(ourAbilPrefix + "Language: Thieves' Cant");
 			// Backstab damage: levels 1-4 double, 5-8 triple, etc.
-			int BSDam = (int)((level - 1) / 4) + 2;
+			int BSDam = (level - 1) / 4 + 2;
 			itsBStab = "+4 To Hit, x" + BSDam + " Damage";
 		}
 		// intended to be set even for 0-level placeholders

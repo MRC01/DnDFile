@@ -9,9 +9,6 @@ import javax.swing.*;
 // This is the GUI panel for basic character information, part 1
 public class PanelBasicInfo1 extends PanelBase implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	// GUI stuff
 	int		kFieldCount;
 	FieldMap[]	itsFields;

@@ -10,9 +10,6 @@ import DnD.model.SpellBook;
  */
 public class PanelSpellDetail extends PanelBase implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	protected static final SpellBook.Spell kEmptySpellItem = new SpellBook.Spell();
 
 	static final int	kFieldLen = 15;

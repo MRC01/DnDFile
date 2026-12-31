@@ -7,11 +7,8 @@ import javax.swing.*;
 // This is the GUI panel for basic combat information. It is a child of PanelCombatInfo.
 public class PanelCombatBasic extends PanelBase implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	static final int	kFieldCount = 5,
-				kFieldLen = 15;
+						kFieldLen = 15;
 
 	// GUI stuff
 	FieldMap[]		itsFields;

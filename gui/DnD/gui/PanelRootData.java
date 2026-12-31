@@ -9,12 +9,10 @@ import java.util.*;
  */
 public class PanelRootData extends JTabbedPane implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	// Colors for tabs
-	public static final Color	TAB_DISABLED = Color.GRAY,
-					TAB_ENABLED = Color.BLACK;
+	public static final Color
+			TAB_DISABLED = Color.GRAY,
+			TAB_ENABLED = Color.BLACK;
 
 	java.util.List<PanelBase>	itsPanels;
 

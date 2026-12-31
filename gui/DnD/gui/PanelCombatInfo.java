@@ -7,9 +7,6 @@ import java.awt.event.*;
  */
 public class PanelCombatInfo extends PanelBase implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	// GUI stuff
 	PanelCombatBasic	itsCombatBasic;
 	PanelSaveThrows		itsSaveThrows;

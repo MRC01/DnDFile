@@ -12,9 +12,6 @@ import DnD.model.Druid;
  */
 public class PanelClassCleric extends PanelClassInfo implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	// Other stuff
 	FieldMap		itsFMHolySymbol;
 	PanelTurnUndead	itsTurnPanel;

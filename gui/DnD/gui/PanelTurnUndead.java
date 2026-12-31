@@ -11,9 +11,6 @@ import DnD.model.Cleric;
  */
 public class PanelTurnUndead extends PanelBase implements ActionListener
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	// GUI stuff
 	// This panel is always a sub-panel of ClassInfo, using the same data
 	PanelClassInfo	itsParent;

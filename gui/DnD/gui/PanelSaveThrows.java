@@ -10,9 +10,6 @@ import DnD.util.*;
  */
 public class PanelSaveThrows extends PanelBase
 {
-	// This stops the Java compiler from complaining
-	private static final long serialVersionUID = 1;
-
 	static final int	kFieldLen = 15;
 
 	// GUI stuff
