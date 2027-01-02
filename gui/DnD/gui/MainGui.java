@@ -115,11 +115,17 @@ public class MainGui extends Container implements ActionListener
 			itsMenuFile.setMnemonic('F');
 			itsMenuBar.add(itsMenuFile);
 			itsMFNew = newMenuItem(itsMenuFile, "New", 'N');
+				itsMFNew.setAccelerator(KeyStroke.getKeyStroke('N', InputEvent.CTRL_DOWN_MASK));
 			itsMFOpen = newMenuItem(itsMenuFile, "Open", 'O');
+				itsMFOpen.setAccelerator(KeyStroke.getKeyStroke('O', InputEvent.CTRL_DOWN_MASK));
 			itsMFSave = newMenuItem(itsMenuFile, "Save", 'S');
+				itsMFSave.setAccelerator(KeyStroke.getKeyStroke('S', InputEvent.CTRL_DOWN_MASK));
 			itsMFSaveAs = newMenuItem(itsMenuFile, "Save As", 'A');
+				itsMFSaveAs.setAccelerator(KeyStroke.getKeyStroke('A', InputEvent.CTRL_DOWN_MASK));
 			itsMFPrint = newMenuItem(itsMenuFile, "Print", 'P');
+				itsMFPrint.setAccelerator(KeyStroke.getKeyStroke('P', InputEvent.CTRL_DOWN_MASK));
 			itsMFExit = newMenuItem(itsMenuFile, "Exit", 'X');
+				itsMFExit.setAccelerator(KeyStroke.getKeyStroke('X', InputEvent.CTRL_DOWN_MASK));
 			// Edit
 			itsMenuEdit = new JMenu("Edit");
 			itsMenuEdit.setMnemonic('E');
